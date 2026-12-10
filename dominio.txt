@@ -1,0 +1,41 @@
+DOMINIO
+====================
+Colección de minerales (coleccion-minerales)
+
+CRUD de algunos de mis ejemplares de una colección personal de minerales, la mayoría recogidos en campo en yacimientos de Almería y Granada.
+Persistencia: json-server (http://localhost:3000/ejemplares, fichero minerales.json).
+
+
+CAMPOS Y TIPOS
+================
+
+Campo            Tipo (TypeScript)    Control en el formulario    Validación
+-----------------------------------------------------------------------------------------------------------------
+id               number               (lo genera json-server)     
+nombre           string               input texto                 obligatorio
+formula          string               input texto                 obligatoria
+localidad        string               select (lista LOCALIDADES)  obligatoria
+sistema          SistemaCristalino    radio buttons               uno de los 7 valores (por defecto "cúbico")
+dureza           number               input number (paso 0.5)     entre 1 y 10 (escala de Mohs)
+pesoGramos       number               input number                mayor que 0
+recogidoEnCampo  boolean              checkbox                    
+genesis          string               textarea                    al menos 10 caracteres
+
+
+TIPOS PROPIOS
+==================
+
+SistemaCristalino (unión de literales):
+  "cúbico" | "tetragonal" | "ortorrómbico" | "hexagonal" | "trigonal" | "monoclínico" | "triclínico"
+
+NuevoEjemplar = Omit<Ejemplar, "id">
+  (lo que se envía al crear o editar, sin el id)
+
+ErroresForm = Partial<Record<keyof NuevoEjemplar, string>>
+  (un mensaje de error opcional por cada campo del formulario)
+
+LOCALIDADES (string[]):
+  Mina de la Raja (Sierra de Lújar), El Hoyazo (Níjar),
+  Barranco del Jaroso (Sierra Almagrera), Karst en yesos de Sorbas,
+  Rodalquilar (Níjar), Minas de Gádor (Berja),
+  Micaesquistos de Sierra Nevada, Cabo de Gata, Otra

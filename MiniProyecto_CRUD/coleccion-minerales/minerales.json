@@ -1,0 +1,114 @@
+{
+  "ejemplares": [
+    {
+      "nombre": "Granate almandino",
+      "formula": "Fe3Al2(SiO4)3",
+      "localidad": "El Hoyazo (Níjar)",
+      "sistema": "cúbico",
+      "dureza": 7.5,
+      "pesoGramos": 51,
+      "recogidoEnCampo": true,
+      "genesis": "Xenocristales en dacitas del volcán de El Hoyazo, procedentes de la fusión parcial de rocas metapelíticas.",
+      "id": 1
+    },
+    {
+      "id": 2,
+      "nombre": "Fluorita",
+      "formula": "CaF2",
+      "localidad": "Mina de la Raja (Sierra de Lújar)",
+      "sistema": "cúbico",
+      "dureza": 4,
+      "pesoGramos": 85,
+      "recogidoEnCampo": true,
+      "genesis": "Mineralización hidrotermal asociada a carbonatos triásicos del complejo Alpujárride."
+    },
+    {
+      "id": 3,
+      "nombre": "Jarosita",
+      "formula": "KFe3(SO4)2(OH)6",
+      "localidad": "Barranco del Jaroso (Sierra Almagrera)",
+      "sistema": "trigonal",
+      "dureza": 3,
+      "pesoGramos": 40,
+      "recogidoEnCampo": true,
+      "genesis": "Alteración supergénica de sulfuros de hierro en los filones de la Sierra Almagrera. Es la localidad tipo del mineral."
+    },
+    {
+      "id": 4,
+      "nombre": "Yeso selenítico",
+      "formula": "CaSO4·2H2O",
+      "localidad": "Karst en yesos de Sorbas",
+      "sistema": "monoclínico",
+      "dureza": 2,
+      "pesoGramos": 230,
+      "recogidoEnCampo": true,
+      "genesis": "Precipitación evaporítica durante la crisis salina del Messiniense en la cuenca de Sorbas."
+    },
+    {
+      "id": 5,
+      "nombre": "Alunita",
+      "formula": "KAl3(SO4)2(OH)6",
+      "localidad": "Rodalquilar (Níjar)",
+      "sistema": "trigonal",
+      "dureza": 3.5,
+      "pesoGramos": 60,
+      "recogidoEnCampo": true,
+      "genesis": "Alteración hidrotermal ácida de rocas volcánicas en la caldera de Rodalquilar."
+    },
+    {
+      "id": 6,
+      "nombre": "Galena",
+      "formula": "PbS",
+      "localidad": "Minas de Gádor (Berja)",
+      "sistema": "cúbico",
+      "dureza": 2.5,
+      "pesoGramos": 150,
+      "recogidoEnCampo": false,
+      "genesis": "Mineralización estratoligada de plomo en dolomías triásicas de la Sierra de Gádor."
+    },
+    {
+      "id": 7,
+      "nombre": "Cerusita",
+      "formula": "PbCO3",
+      "localidad": "Minas de Gádor (Berja)",
+      "sistema": "ortorrómbico",
+      "dureza": 3,
+      "pesoGramos": 25,
+      "recogidoEnCampo": false,
+      "genesis": "Oxidación de la galena en la zona superficial de los yacimientos."
+    },
+    {
+      "id": 8,
+      "nombre": "Cordierita",
+      "formula": "Mg2Al4Si5O18",
+      "localidad": "El Hoyazo (Níjar)",
+      "sistema": "ortorrómbico",
+      "dureza": 7,
+      "pesoGramos": 8,
+      "recogidoEnCampo": true,
+      "genesis": "Enclaves metamórficos fundidos parcialmente y arrastrados por el magma dacítico."
+    },
+    {
+      "id": 9,
+      "nombre": "Distena",
+      "formula": "Al2SiO5",
+      "localidad": "Micaesquistos de Sierra Nevada",
+      "sistema": "triclínico",
+      "dureza": 5.5,
+      "pesoGramos": 18,
+      "recogidoEnCampo": true,
+      "genesis": "Metamorfismo de alta presión en los esquistos del complejo Nevado-Filábride."
+    },
+    {
+      "id": 10,
+      "nombre": "Calcopirita",
+      "formula": "CuFeS2",
+      "localidad": "Barranco del Jaroso (Sierra Almagrera)",
+      "sistema": "tetragonal",
+      "dureza": 3.5,
+      "pesoGramos": 55,
+      "recogidoEnCampo": false,
+      "genesis": "Relleno hidrotermal de filones de sulfuros polimetálicos."
+    }
+  ]
+}
